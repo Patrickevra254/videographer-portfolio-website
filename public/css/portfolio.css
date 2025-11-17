@@ -1,0 +1,226 @@
+:root {
+  --gold: #D4AF37;
+  --gold-light: #F4D98E;
+  --dark: #0d0d0d;
+  --text-light: #f2f2f2;
+}
+
+/* FONT FAMILY BASE */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #ffffff;
+}
+
+/* HEADINGS */
+h1, .display-1, .display-2 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+p, li, span, small {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  color: #e6e6e6;
+}
+
+/* border */
+
+.border-gold {
+  border: 1.5px solid var(--gold) !important;
+}
+
+
+/* CONTROL FONT SCALES */
+h1 { font-size: 4rem; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 1.75rem; }
+h4 { font-size: 1.4rem; }
+h5 { font-size: 1.15rem; }
+p  { font-size: 1rem; }
+
+/* GOLD TEXT HELPERS */
+.text-gold { color: var(--gold) !important; }
+
+/* BUTTONS */
+.btn-gold {
+  background: var(--gold);
+  color: #000;
+  border-radius: 4px;
+  padding: 0.65rem 1.8rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  border: none;
+}
+.btn-gold:hover {
+  background: var(--gold-light);
+  color: #000;
+}
+
+.btn-outline-gold {
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  border-radius: 4px;
+  font-weight: 500;
+  padding: 0.65rem 1.8rem;
+  transition: 0.3s ease;
+}
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+/* For dark sections */
+.section-dark {
+  background: var(--dark);
+}
+
+
+body {
+  background: var(--dark);
+  color: var(--text-light);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Studio Title Feel */
+.brand-font {
+  font-family: 'Bebas Neue', sans-serif !important;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+section {
+    scroll-margin-top: 80px; /* default for desktop */
+}
+
+@media (max-width: 992px) {
+    section {
+        scroll-margin-top: 80px; /* medium screens */
+    }
+}
+
+@media (max-width: 576px) {
+    section {
+        scroll-margin-top: 80px; /* mobile screens */
+    }
+}
+
+/* === Gold Cinematic Scrollbar === */
+
+/* Width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track (Background) */
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+/* Thumb (Sliding Part) */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d4af37, #f7e27c);
+  border-radius: 20px;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+}
+
+/* Thumb Hover */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #f7e27c, #d4af37);
+}
+
+
+/* Gold Accent */
+/* .text-gold {
+  color: var(--gold);
+} */
+
+/* NAV Glass Cinematic */
+.glass-nav {
+  background: rgba(13, 13, 13, 0.45);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+  transition: background 0.4s ease;
+}
+.glass-nav.scrolled {
+  background: rgba(10, 10, 10, 0.85);
+}
+
+/* Nav Links */
+/* .nav-link {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  position: relative;
+  color: var(--text-light) !important;
+  transition: 0.3s ease;
+} */
+
+/* Nav Links (Refined Weight Look) */
+.nav-link {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 0.95rem; /* smaller = visually lighter */
+  letter-spacing: 0.5px; /* reduced spacing = softer */
+  text-transform: uppercase;
+  position: relative;
+  color: var(--text-light) !important;
+  transition: 0.3s ease;
+  opacity: 0.85; /* visually lighter without changing weight */
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+  opacity: 1;
+}
+
+
+/* Underline Hover Effect */
+.nav-link::after {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: var(--gold);
+  transition: width 0.3s;
+  margin-top: 3px;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+/* .nav-link:hover {
+  color: var(--gold) !important;
+} */
+
+/* Active Section Highlight (Bootstrap ScrollSpy) */
+.nav-link.active {
+  color: var(--gold) !important;
+  opacity: 1 !important;
+  font-size: 1.4rem; /* slightly bigger = visually bold */
+  letter-spacing: 1px; /* subtle emphasis */
+}
+
+
+/* CTA Button */
+.btn-gold {
+  background: var(--gold);
+  color: #111;
+  border-radius: 30px;
+  padding: 8px 22px;
+  font-family: 'Bebas Neue', sans-serif !important;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+.btn-gold:hover { background: var(--gold-light); }
+
+
+
+
